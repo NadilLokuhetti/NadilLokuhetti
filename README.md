@@ -6,28 +6,30 @@
   <a href="https://www.linkedin.com/in/nadil-lokuhetti04/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-Software Engineer focused on scalable backend systems, full-stack web & mobile apps, and API engineering. BEng (Hons) Software Engineering graduate from **IIT / University of Westminster**.
+Software Engineer building real-world systems across **FinTech, Telecom APIs, EdTech, and AI/RAG** — from GSMA-compliant telecom services and corporate banking workflows to LLM-powered web intelligence. BEng (Hons) Software Engineering graduate from **IIT / University of Westminster**.
 
 ---
 
 ## Experience
 
 - **Associate Software Engineer** — *AMDT School of Creativity* *(Oct 2025 – Present)*  
-  Developing a University LMS (**Angular**, **.NET**) and contributing to a corporate banking system for **Standard Chartered Bank (SCB)**.
+  Building full-stack university platforms (**Angular**, **.NET**) and contributing to corporate banking solutions for **Standard Chartered Bank (SCB)**.
 - **Trainee Software Engineer** — *Dialog Axiata PLC – Ideamart* *(May 2023 – Apr 2024)*  
-  Built scalable **Spring Boot** REST APIs (Location Tracking, GSMA-compliant OTP), Web Widget v3, and contributed to the **Ideabiz V2** API marketplace.
+  Engineered production **Spring Boot** telecom APIs (MSISDN location tracking, GSMA-compliant OTP, dynamic third-party API caller), **Web Widget v3**, and helped redesign the **Ideabiz V2** API marketplace.
 
 ---
 
-## Featured Projects
+## Notable Projects & Builds
 
-| Project | Overview | Stack |
+| Project | What Makes It Interesting | Stack |
 | :--- | :--- | :--- |
-| **[AMDT Official Website](https://amdt.lk/)** | Official web platform & admissions flows | Responsive Web, SEO |
-| **Student Support & Communication App** | Real-time university chat, schedules & alerts | React Native, .NET Core |
-| **University LMS** | Courses, enrollments, assignments & auth | Angular, .NET Core, Node.js, React |
-| **SCB Bank Inventory System** | Corporate accounts, overdrafts & tracking | Angular, .NET Core |
-| **[WebScribe](https://github.com/NadilLokuhetti/WebScribe)** | AI web scraping & summarization using LLMs & RAG | Python, Selenium, FAISS, FastAPI |
+| **[WebScribe](https://github.com/NadilLokuhetti/WebScribe)** | AI pipeline that scrapes, embeds, and summarizes dynamic websites using LLMs & RAG | Python, Selenium, FAISS, FastAPI |
+| **SCB Bank Inventory System** | Corporate banking module for accounts, overdraft processing, interest calculations & overdue tracking | Angular, .NET Core |
+| **Telecom API Suite *(Dialog)*** | MSISDN radius location-tracking API, GSMA-compliant OTP auth & admin blacklisting/whitelisting controls | Java, Spring Boot |
+| **Student Support Mobile App** | Real-time student-staff chat, live class schedule alerts & assignment tracking | React Native, .NET Core |
+| **University LMS & [amdt.lk](https://amdt.lk/)** | End-to-end learning management platform & official university web presence | Angular, .NET Core, Node.js |
+| **[Concurrency Simulations](https://github.com/NadilLokuhetti/Systems-Simulations-Concurrency)** | Multithreaded Java simulations exploring synchronization in banking & queuing systems | Java (Multithreading) |
+| **[Formal Battleships Spec](https://github.com/NadilLokuhetti/Battleships-B-Formal-Specification)** | Mathematically verified B-Method formal specification of game state & invariants | Atelier B, ProB |
 
 ---
 
