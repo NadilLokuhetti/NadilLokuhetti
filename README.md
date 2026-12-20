@@ -1,4 +1,8 @@
-<h1>Nadil Lokuhetti</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img src="./assets/banner-dark.svg" alt="Nadil Lokuhetti — Software Engineer" width="100%" />
+</picture>
 
 <p>
   <a href="https://nadillokuhetti.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-1a6fdb?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -36,12 +40,20 @@ Software Engineer building real-world systems across **FinTech, Telecom APIs, Ed
 ## Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,cs,php,html,css,r"
-       alt="Java, Python, JavaScript, TypeScript, C#, PHP, HTML5, CSS3, R" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,javascript,typescript,cs,php,html,css,r&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,python,javascript,typescript,cs,php,html,css,r&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,cs,php,html,css,r"
+         alt="Java, Python, JavaScript, TypeScript, C#, PHP, HTML5, CSS3, R" />
+  </picture>
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=dotnet,spring,angular,react,nodejs,vue,laravel,mysql,selenium,git,bitbucket,postman"
-       alt=".NET, Spring Boot, Angular, React, React Native, Node.js, Vue.js, Laravel, MySQL, Selenium, Git, Bitbucket, Postman" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dotnet,spring,angular,react,nodejs,vue,laravel,mysql,selenium,git,bitbucket,postman&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=dotnet,spring,angular,react,nodejs,vue,laravel,mysql,selenium,git,bitbucket,postman&theme=light" />
+    <img src="https://skillicons.dev/icons?i=dotnet,spring,angular,react,nodejs,vue,laravel,mysql,selenium,git,bitbucket,postman"
+         alt=".NET, Spring Boot, Angular, React, React Native, Node.js, Vue.js, Laravel, MySQL, Selenium, Git, Bitbucket, Postman" />
+  </picture>
 </p>
 
 `OOP` · `DSA` · `TDD` · `RESTful APIs` · `Agile / Scrum` · `LLMs & RAG` · `JIRA`
@@ -51,15 +63,16 @@ Software Engineer building real-world systems across **FinTech, Telecom APIs, Ed
 ## GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=NadilLokuhetti&theme=tokyonight&hide_border=true&show_icons=true&count_private=true"
-       height="165" alt="Nadil Lokuhetti's GitHub Stats"/>
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=NadilLokuhetti&theme=tokyonight&hide_border=true&layout=compact"
-       height="165" alt="Nadil Lokuhetti's Top Languages"/>
-</p>
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=NadilLokuhetti&theme=tokyonight&hide_border=true"
-       alt="Nadil Lokuhetti's GitHub Streak Stats"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img src="./assets/stats-dark.svg" alt="Nadil Lokuhetti's GitHub Stats" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg" />
+    <img src="./assets/langs-dark.svg" alt="Nadil Lokuhetti's Top Languages" width="49%" />
+  </picture>
 </p>
 
 <p align="left">

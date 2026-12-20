@@ -1,0 +1,41 @@
+<svg width="860" height="152" viewBox="0 0 860 152" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nadil Lokuhetti — Software Engineer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="860" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1a6fdb"/>
+    </linearGradient>
+    <pattern id="dots-dark" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#30363d" opacity="0.7"/>
+    </pattern>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="0.5" y="0.5" width="859" height="151" rx="10" fill="url(#bg-dark)" stroke="#30363d"/>
+
+  <!-- Subtle right dot grid -->
+  <rect x="610" y="1" width="249" height="150" rx="10" fill="url(#dots-dark)"/>
+
+  <!-- Subtle geometric accent lines on right -->
+  <g opacity="0.35" stroke="#3b82f6" stroke-width="1.2">
+    <path d="M680 42 H760 L784 66 H824" fill="none"/>
+    <path d="M710 108 H770 L794 84 H824" fill="none"/>
+    <circle cx="680" cy="42" r="3" fill="#3b82f6"/>
+    <circle cx="710" cy="108" r="3" fill="#3b82f6"/>
+    <circle cx="824" cy="66" r="3" fill="#1a6fdb"/>
+    <circle cx="824" cy="84" r="3" fill="#1a6fdb"/>
+  </g>
+
+  <!-- Left portfolio accent bar -->
+  <rect x="28" y="30" width="4" height="92" rx="2" fill="url(#accent-dark)"/>
+
+  <!-- Text content -->
+  <text x="48" y="64" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.4">Nadil Lokuhetti</text>
+
+  <text x="48" y="92" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500">Software Engineer  ·  FinTech  ·  Telecom APIs  ·  EdTech  ·  AI / RAG</text>
+
+  <text x="48" y="118" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Colombo, Sri Lanka  ·  BEng (Hons) Software Engineering — IIT / University of Westminster</text>
+</svg>
