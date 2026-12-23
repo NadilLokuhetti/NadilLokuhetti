@@ -41,16 +41,16 @@ Software Engineer building real-world systems across **FinTech, Telecom APIs, Ed
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,javascript,typescript,cs,php,html,css,r&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,python,javascript,typescript,cs,php,html,css,r&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cpython%2Cjavascript%2Ctypescript%2Ccs%2Cphp%2Chtml%2Ccss%2Cr&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cpython%2Cjavascript%2Ctypescript%2Ccs%2Cphp%2Chtml%2Ccss%2Cr&theme=light" />
     <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,cs,php,html,css,r"
          alt="Java, Python, JavaScript, TypeScript, C#, PHP, HTML5, CSS3, R" />
   </picture>
 </p>
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dotnet,spring,angular,react,nodejs,vue,laravel,mysql,selenium,git,bitbucket,postman&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=dotnet,spring,angular,react,nodejs,vue,laravel,mysql,selenium,git,bitbucket,postman&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dotnet%2Cspring%2Cangular%2Creact%2Cnodejs%2Cvue%2Claravel%2Cmysql%2Cselenium%2Cgit%2Cbitbucket%2Cpostman&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=dotnet%2Cspring%2Cangular%2Creact%2Cnodejs%2Cvue%2Claravel%2Cmysql%2Cselenium%2Cgit%2Cbitbucket%2Cpostman&theme=light" />
     <img src="https://skillicons.dev/icons?i=dotnet,spring,angular,react,nodejs,vue,laravel,mysql,selenium,git,bitbucket,postman"
          alt=".NET, Spring Boot, Angular, React, React Native, Node.js, Vue.js, Laravel, MySQL, Selenium, Git, Bitbucket, Postman" />
   </picture>
